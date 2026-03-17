@@ -1,15 +1,33 @@
 <!DOCTYPE html>
 <html lang="en">
+
+
+
+
+
 <head>
     <meta charset="UTF-8">
     <title>AddPerson</title>
-
-
-
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
+
+
+
+
+
+
+
+
 <body>
+
+
+
 <h1>Add a person</h1>
-    <form>
+
+
+
+    <form class="addForm" id="addForm">
 
         <label for="name">Full Name:</label>
         <input type="text" id="name" name="name" placeholder="Enter full name" required>
@@ -61,11 +79,46 @@
 
         <br><br>
 
-        <button type="submit">Submit</button>
+        <button class = "addbutton" type="submit">Submit</button>
 
     </form>
-    <button class="backbutton">back</button>
+
+
+    <!-- <p id="status"></p> -->
+
+
+    <button class = "addpage-backbutton" >back</button>
+
+
+    <br>
+
+<form id="form">
+    <div class="searchbar-box">
+        <input type="search" id="query" name="q" placeholder="Search...">
+        <button class = "addpage-searchbutton">Search</button>
+    </div>
+</form>
+
+
+
+
+
+    <div id="scrollingblock">
+        <p id="status1"></p>
+        <div id="peopleList"></div>
+    </div>
+
+
+
+
 
 <script src="script.js"></script>
 </body>
+
+
+
+
+
+
+
 </html>

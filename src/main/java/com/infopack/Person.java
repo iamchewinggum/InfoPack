@@ -7,8 +7,6 @@ import java.util.Scanner;
 public class Person {
 
 
-    //a person has
-    //--------------------------------------------------------------------------------variables
     private String name;
     private int age;
     private String birthday;
@@ -21,8 +19,6 @@ public class Person {
     private String insuranceCompany;
 
 
-    //getters
-    //-------------------------------------------------------------------------------getters
     public String get_name() {
         return name;
     }
@@ -64,10 +60,13 @@ public class Person {
     }
 
 
-    //setters
-    //-------------------------------------------------------------------------------setters
-    // allows you to make changes to your variables
-    //these variables belong to the class - human
+
+
+
+
+
+
+
 
 
     public void set_name(String name) {
@@ -111,11 +110,9 @@ public class Person {
     }
 
 
-    //builds a person
-    //-------------------------------------------------------------------------------constructor
-    //11 paramteres in Person constructor//
-    //the constructor will be used when creating a new person
-    //the parameters will hold the vaules that will be assigned to the varibles of the human
+
+
+
     Person(String name,
            int age,
            String birthday,
@@ -140,10 +137,7 @@ public class Person {
     }
 
 
-    //methods/functions of the class human
 
-
-    //----------------------------------------------------------------------------------------------------display personInfo DONE!!!
     public void personInfo() {
         System.out.println("this information is for ---> " + name);
         System.out.println("Age: " + age);

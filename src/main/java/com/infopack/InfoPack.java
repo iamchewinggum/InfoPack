@@ -1,7 +1,4 @@
 package com.infopack;
-/*
-this is the app
- */
 import java.util.Scanner;
 import java.util.ArrayList;
 import java.awt.Desktop;
@@ -9,22 +6,17 @@ import java.io.File;
 
 
 public class InfoPack {
-    //variables for class InfoPack
 
 
 
-    //private boolean - AppIsrunning
 
     private boolean AppIsrunning;
 
-    //arraylist for objects -> Person
+
     ArrayList<Person> familyMembers;
 
 
 
-
-    //constructor
-    //this is the app
 
     InfoPack(){
         this.AppIsrunning = true;
@@ -38,20 +30,13 @@ public class InfoPack {
 
 
 
-    //methods/functions//
-
-    // this is where it all happens
-
-    //methods/function
-    //runInfoPack()
-
     public void runInfoPack(){
 
 
         //scanner will be used to get users input
         Scanner scanner = new Scanner(System.in);
 
-        Messages m = new Messages();
+        //Messages m = new Messages();
         //m.get_hiMessage();
         //System.out.println(m.get_hiMessage());
 
@@ -83,7 +68,7 @@ public class InfoPack {
 
                 case 1:
                     //PRINT OUT ABOUTINFOPACK
-                    System.out.println(m.get_AboutInfoPack());
+                    //System.out.println(m.get_AboutInfoPack());
                     break;
                 case 2:
                     //ADD A PERSON
@@ -198,20 +183,16 @@ public class InfoPack {
 
 
 
-    // methods inside of InfoPack
-    // methods ----------------------------------------------- functions
-
-
-    //method used in runInfoPack
-    //ExitApp
     private void ExitApp(){
         AppIsrunning = false;
         System.out.println("Exiting App");
     }
 
 
-    //method used in runInfoPack
-    //displayMenu
+
+
+
+
     private static void displayMenu(){
         System.out.println("1. About InfoPack");
         System.out.println("2. Add");
@@ -225,10 +206,10 @@ public class InfoPack {
         System.out.println("select a number: ");
     }
 
-    //method used in runInfoPack
-    //buildPerson
 
-    // Helper method to build a new Person interactively
+
+
+
     private static Person buildPerson(Scanner scanner) {
         System.out.print("Name: ");        String name = scanner.nextLine().trim();
         System.out.print("Age: ");         int age = safeInt(scanner.nextLine());
@@ -248,8 +229,7 @@ public class InfoPack {
     }
 
 
-    //method in buildPerson
-    //safeInt
+
 
     private static int safeInt(String input) {
         try { return Integer.parseInt(input.trim()); }
@@ -285,8 +265,6 @@ public class InfoPack {
 
 
 
-
-    //----------------------------------------------------------------------------------------------------display allFamilyMembersInfo DONE!!!
     public void allFamilyMemberInfo() {
         if(familyMembers.size() <= 0){
             System.out.println("you need to add a family member first");
@@ -302,7 +280,12 @@ public class InfoPack {
     }
 
 
-    //---------------------------------------------------------------------------------------------------AddPerson DONE!!!
+
+
+
+
+
+
     public void addPerson(Person person) {
 
         if (familyMembers != null) {
@@ -318,7 +301,9 @@ public class InfoPack {
     }
 
 
-    //-------------------------------------------------------------------------------------------------removePerson DONE!!!
+
+
+
 
 
     public void removePerson(String name) {
@@ -337,6 +322,10 @@ public class InfoPack {
             System.out.println("Person named '" + name + "' not found in your InfoPack."); //if not found
         }
     }
+
+
+
+
 
 
 
@@ -361,26 +350,16 @@ public class InfoPack {
     }
 
 
-    //------------------------------------------------------------------------------------------------updatePerson DONE!!!
-    //what is p and what is it used for?
-    //p is a person object
-    //this person object can use any public person functions
-    //function/methods it can use are:
-    //get_name()
-    //get_age()
-    //get_birthday()
-    //getPhoneNumber()
-    //getEmail()
-    //getHomeAddress()
-    //getAllergies()
-    //getMedication()
-    //getSpecialneedsOrAccomodation()
+
+
+
+
+
 
     public void updatePerson(Scanner scanner, String name) {
         boolean found = false;
-        if (familyMembers != null) {
+        if (familyMembers == null || familyMembers.isEmpty()) {
             System.out.println("you need to add a family member first");
-            System.out.println("add a family member to your InfoPack");
             return;
         }
 
@@ -508,9 +487,6 @@ public class InfoPack {
 
 
 
-
-    //method
-    //update_menu used in updatePerson method *
     public void update_menu() {
         System.out.println("1. name");
         System.out.println("2. Age");
@@ -533,8 +509,7 @@ public class InfoPack {
 
 
 
-    // Returns person info as a String
-    // getPersonInfoAsString
+
     public String getPersonInfoAsString() {
         StringBuilder sb = new StringBuilder();
 
